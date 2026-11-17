@@ -1,0 +1,602 @@
+[
+  {
+    "name": "Tire Pressure Gauge",
+    "description": "Compact gauge for checking vehicle tire pressure.",
+    "price": 189.53,
+    "category": "Automotive"
+  },
+  {
+    "name": "Magnetic Chess Set",
+    "description": "Portable chess set with magnetic pieces.",
+    "price": 71.41,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Sticky Notes Pack",
+    "description": "Assorted adhesive notes for reminders and quick messages.",
+    "price": 96.8,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Stainless Steel Bottle",
+    "description": "Reusable insulated bottle designed to keep drinks at temperature.",
+    "price": 153.33,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Desk Lamp",
+    "description": "LED desk lamp with adjustable brightness and color temperature.",
+    "price": 268.02,
+    "category": "Electronics"
+  },
+  {
+    "name": "Pet Blanket",
+    "description": "Soft washable blanket for a pet's resting area.",
+    "price": 17.47,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "External SSD",
+    "description": "Compact solid-state drive for fast portable file storage.",
+    "price": 12.33,
+    "category": "Electronics"
+  },
+  {
+    "name": "Yoga Mat",
+    "description": "Non-slip exercise mat with cushioning for floor workouts.",
+    "price": 212.4,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Cotton Socks",
+    "description": "Breathable everyday socks in a comfortable multipack.",
+    "price": 287.3,
+    "category": "Clothing"
+  },
+  {
+    "name": "Electric Toothbrush",
+    "description": "Rechargeable toothbrush with a built-in two-minute timer.",
+    "price": 281.21,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Emergency Flashlight",
+    "description": "Compact rechargeable flashlight for roadside situations.",
+    "price": 22.34,
+    "category": "Automotive"
+  },
+  {
+    "name": "Hair Brush",
+    "description": "Detangling brush with flexible bristles for everyday grooming.",
+    "price": 195.64,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Jigsaw Puzzle",
+    "description": "A 1000-piece puzzle featuring a detailed landscape illustration.",
+    "price": 193.25,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Bath Soap Set",
+    "description": "Set of gently scented bars for daily cleansing.",
+    "price": 219.68,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Laptop Stand",
+    "description": "Adjustable stand that raises a laptop to a more comfortable viewing height.",
+    "price": 82.03,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Windshield Sun Shade",
+    "description": "Foldable reflective shade to reduce sunlight entering a parked car.",
+    "price": 160.38,
+    "category": "Automotive"
+  },
+  {
+    "name": "Sunscreen Lotion",
+    "description": "Broad-spectrum sunscreen lotion for daily outdoor use.",
+    "price": 116.0,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Denim Jeans",
+    "description": "Straight-fit denim jeans with five-pocket styling.",
+    "price": 210.49,
+    "category": "Clothing"
+  },
+  {
+    "name": "Cable Organizer Clips",
+    "description": "Adhesive clips for routing small cables neatly inside a vehicle.",
+    "price": 258.71,
+    "category": "Automotive"
+  },
+  {
+    "name": "Introduction to Programming",
+    "description": "A beginner-friendly guide to programming concepts and problem solving.",
+    "price": 162.49,
+    "category": "Books"
+  },
+  {
+    "name": "Polo Shirt",
+    "description": "Short-sleeve polo shirt with a classic collar.",
+    "price": 31.0,
+    "category": "Clothing"
+  },
+  {
+    "name": "Desk Organizer",
+    "description": "Multi-compartment organizer for stationery and small accessories.",
+    "price": 263.33,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Hiking Backpack",
+    "description": "Lightweight daypack with adjustable straps and multiple compartments.",
+    "price": 72.52,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Sports Leggings",
+    "description": "Stretch athletic leggings designed for training and daily wear.",
+    "price": 182.5,
+    "category": "Clothing"
+  },
+  {
+    "name": "Cotton Bath Towel",
+    "description": "Soft absorbent cotton towel for everyday use.",
+    "price": 178.21,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Laundry Basket",
+    "description": "Lightweight ventilated basket with integrated handles.",
+    "price": 243.49,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Notebook",
+    "description": "Hardcover ruled notebook for notes and planning.",
+    "price": 66.05,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Camping Lantern",
+    "description": "Rechargeable LED lantern for camping and emergency lighting.",
+    "price": 27.16,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Gel Pen Set",
+    "description": "Pack of smooth-writing gel pens in assorted colors.",
+    "price": 283.06,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Wooden Building Blocks",
+    "description": "Colorful wooden blocks for creative construction play.",
+    "price": 296.88,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Litter Scoop",
+    "description": "Lightweight scoop for routine cat litter maintenance.",
+    "price": 30.45,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "Noise-Canceling Headphones",
+    "description": "Over-ear headphones with active noise cancellation and a built-in microphone.",
+    "price": 29.28,
+    "category": "Electronics"
+  },
+  {
+    "name": "Document Folder",
+    "description": "Durable folder for organizing and carrying paperwork.",
+    "price": 197.83,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Canvas Belt",
+    "description": "Adjustable woven belt with a metal buckle.",
+    "price": 254.77,
+    "category": "Clothing"
+  },
+  {
+    "name": "Running Shorts",
+    "description": "Lightweight athletic shorts with an elastic waistband.",
+    "price": 49.6,
+    "category": "Clothing"
+  },
+  {
+    "name": "Stapler",
+    "description": "Desktop stapler with a built-in staple remover.",
+    "price": 274.65,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Whiteboard",
+    "description": "Compact dry-erase board for notes and planning.",
+    "price": 120.8,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Nonstick Frying Pan",
+    "description": "Aluminum frying pan with a nonstick cooking surface.",
+    "price": 11.37,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Shampoo",
+    "description": "Everyday cleansing shampoo for regular hair care.",
+    "price": 65.62,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Pet Food Bowl",
+    "description": "Non-slip stainless steel bowl for cats or dogs.",
+    "price": 169.94,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "Winter Beanie",
+    "description": "Knitted beanie designed for comfortable cold-weather wear.",
+    "price": 32.18,
+    "category": "Clothing"
+  },
+  {
+    "name": "Ballpoint Pen Set",
+    "description": "Pack of reliable ballpoint pens for everyday writing.",
+    "price": 76.62,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Pet Travel Carrier",
+    "description": "Ventilated carrier for transporting small pets.",
+    "price": 121.92,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "Storage Container Set",
+    "description": "Stackable airtight containers for pantry and kitchen organization.",
+    "price": 68.86,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Ceramic Coffee Mug",
+    "description": "Durable ceramic mug suitable for hot and cold beverages.",
+    "price": 68.32,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "The Science of Habits",
+    "description": "An overview of how routines form and how behavior can change.",
+    "price": 167.17,
+    "category": "Books"
+  },
+  {
+    "name": "Remote Control Car",
+    "description": "Battery-powered toy car with a handheld remote controller.",
+    "price": 206.48,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Stainless Steel Water Bottle",
+    "description": "Durable reusable bottle for workouts and outdoor activities.",
+    "price": 71.07,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Face Moisturizer",
+    "description": "Daily moisturizer formulated for comfortable skin hydration.",
+    "price": 113.25,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Smart Watch",
+    "description": "Fitness-focused smartwatch with heart-rate tracking and phone notifications.",
+    "price": 128.6,
+    "category": "Electronics"
+  },
+  {
+    "name": "Portable Picnic Blanket",
+    "description": "Foldable outdoor blanket with a water-resistant underside.",
+    "price": 111.67,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Trunk Organizer",
+    "description": "Foldable storage organizer for keeping a car trunk tidy.",
+    "price": 128.67,
+    "category": "Automotive"
+  },
+  {
+    "name": "Cycling Gloves",
+    "description": "Padded gloves designed to improve comfort while cycling.",
+    "price": 191.97,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Webcam",
+    "description": "Full HD webcam with built-in microphone and privacy cover.",
+    "price": 221.86,
+    "category": "Electronics"
+  },
+  {
+    "name": "Conditioner",
+    "description": "Hair conditioner designed to soften and detangle hair.",
+    "price": 82.66,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Everyday Mathematics",
+    "description": "An accessible introduction to useful mathematical ideas.",
+    "price": 219.86,
+    "category": "Books"
+  },
+  {
+    "name": "Art Supply Set",
+    "description": "Starter kit with colored pencils, markers, and drawing paper.",
+    "price": 233.58,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Dog Chew Toy",
+    "description": "Durable chew toy intended for supervised play.",
+    "price": 299.26,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "Power Bank",
+    "description": "Portable 20000mAh battery pack with USB-C fast charging.",
+    "price": 204.13,
+    "category": "Electronics"
+  },
+  {
+    "name": "Gardening for Beginners",
+    "description": "A practical handbook covering soil, planting, watering, and maintenance.",
+    "price": 249.41,
+    "category": "Books"
+  },
+  {
+    "name": "Hand Cream",
+    "description": "Quick-absorbing hand cream for dry skin.",
+    "price": 54.24,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Digital Kitchen Scale",
+    "description": "Compact scale for accurately measuring cooking ingredients.",
+    "price": 165.07,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "description": "Compact mechanical keyboard with tactile switches and adjustable backlighting.",
+    "price": 69.68,
+    "category": "Electronics"
+  },
+  {
+    "name": "The Art of Learning",
+    "description": "A practical guide to building skills through deliberate practice.",
+    "price": 242.81,
+    "category": "Books"
+  },
+  {
+    "name": "Cooking at Home",
+    "description": "A collection of straightforward recipes for everyday meals.",
+    "price": 174.68,
+    "category": "Books"
+  },
+  {
+    "name": "Foam Roller",
+    "description": "Textured foam roller for warm-ups and post-workout mobility.",
+    "price": 33.45,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Car Phone Holder",
+    "description": "Adjustable dashboard phone mount for hands-free navigation.",
+    "price": 36.01,
+    "category": "Automotive"
+  },
+  {
+    "name": "USB-C Hub",
+    "description": "Multiport adapter with USB-A, HDMI, and USB-C connections.",
+    "price": 85.04,
+    "category": "Electronics"
+  },
+  {
+    "name": "Board Game",
+    "description": "Family-friendly strategy game for two to four players.",
+    "price": 168.63,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Resistance Bands",
+    "description": "Set of elastic training bands with multiple resistance levels.",
+    "price": 17.09,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Cat Scratching Post",
+    "description": "Stable scratching post wrapped in durable sisal rope.",
+    "price": 68.53,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "Science Experiment Kit",
+    "description": "Beginner science kit with simple supervised experiments.",
+    "price": 13.02,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Mini Basketball Hoop",
+    "description": "Door-mounted hoop designed for indoor casual play.",
+    "price": 82.88,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Seat Back Organizer",
+    "description": "Multi-pocket organizer that attaches to the back of a car seat.",
+    "price": 116.65,
+    "category": "Automotive"
+  },
+  {
+    "name": "Tennis Balls",
+    "description": "Pack of pressurized balls suitable for recreational tennis.",
+    "price": 85.92,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "LED Night Light",
+    "description": "Plug-in night light with a soft automatic dusk-to-dawn sensor.",
+    "price": 5.43,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Rain Jacket",
+    "description": "Lightweight water-resistant jacket with an adjustable hood.",
+    "price": 103.3,
+    "category": "Clothing"
+  },
+  {
+    "name": "Paper Clips",
+    "description": "Box of metal paper clips for organizing documents.",
+    "price": 139.54,
+    "category": "Office Supplies"
+  },
+  {
+    "name": "Cat Teaser Toy",
+    "description": "Interactive wand toy designed for supervised cat play.",
+    "price": 81.4,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "Understanding Nature",
+    "description": "An illustrated introduction to ecosystems, wildlife, and the environment.",
+    "price": 258.99,
+    "category": "Books"
+  },
+  {
+    "name": "Chef Knife",
+    "description": "Stainless steel kitchen knife with an ergonomic handle.",
+    "price": 62.45,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Pet Grooming Brush",
+    "description": "Brush designed to remove loose fur during grooming.",
+    "price": 269.7,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "Zip-Up Hoodie",
+    "description": "Fleece-lined hoodie with a front zipper and two pockets.",
+    "price": 104.38,
+    "category": "Clothing"
+  },
+  {
+    "name": "Plush Teddy Bear",
+    "description": "Soft stuffed bear suitable for play or decoration.",
+    "price": 253.4,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "The Creative Mind",
+    "description": "A collection of ideas and exercises for developing creative thinking.",
+    "price": 292.02,
+    "category": "Books"
+  },
+  {
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with adjustable DPI and USB receiver.",
+    "price": 193.08,
+    "category": "Electronics"
+  },
+  {
+    "name": "Nail Care Kit",
+    "description": "Portable kit containing basic manicure tools.",
+    "price": 51.95,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Classic T-Shirt",
+    "description": "Everyday cotton T-shirt with a regular fit.",
+    "price": 242.42,
+    "category": "Clothing"
+  },
+  {
+    "name": "Travel Toiletry Bag",
+    "description": "Compact zippered organizer for personal care essentials.",
+    "price": 184.1,
+    "category": "Beauty & Personal Care"
+  },
+  {
+    "name": "Personal Finance Basics",
+    "description": "An introductory guide to budgeting, saving, and financial planning.",
+    "price": 186.88,
+    "category": "Books"
+  },
+  {
+    "name": "Car Wash Sponge",
+    "description": "Soft sponge designed for washing vehicle exterior surfaces.",
+    "price": 298.84,
+    "category": "Automotive"
+  },
+  {
+    "name": "Jump Rope",
+    "description": "Adjustable skipping rope with comfortable handles.",
+    "price": 89.3,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "name": "Dog Leash",
+    "description": "Durable nylon leash with a comfortable handle.",
+    "price": 176.82,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "World History Overview",
+    "description": "A concise survey of major events and civilizations throughout history.",
+    "price": 115.73,
+    "category": "Books"
+  },
+  {
+    "name": "Playing Cards",
+    "description": "Standard deck of durable playing cards.",
+    "price": 97.03,
+    "category": "Toys & Games"
+  },
+  {
+    "name": "Portable Tire Inflator",
+    "description": "Compact electric pump for inflating compatible vehicle tires.",
+    "price": 291.42,
+    "category": "Automotive"
+  },
+  {
+    "name": "Cutting Board",
+    "description": "Reversible food-safe cutting board for everyday kitchen preparation.",
+    "price": 196.18,
+    "category": "Home & Kitchen"
+  },
+  {
+    "name": "Microfiber Cleaning Cloths",
+    "description": "Reusable soft cloths for cleaning vehicle surfaces.",
+    "price": 238.34,
+    "category": "Automotive"
+  },
+  {
+    "name": "Pet Water Fountain",
+    "description": "Circulating water dispenser with a replaceable filter.",
+    "price": 154.57,
+    "category": "Pet Supplies"
+  },
+  {
+    "name": "Bluetooth Speaker",
+    "description": "Portable speaker with clear sound, Bluetooth connectivity, and rechargeable battery.",
+    "price": 10.92,
+    "category": "Electronics"
+  }
+]
